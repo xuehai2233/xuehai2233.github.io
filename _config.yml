@@ -1,0 +1,8 @@
+title: 我的技术博客
+description: 记录技术成长，分享编程心得
+baseurl: ""
+url: "https://xuehai2233.github.io"
+author: 学海
+
+markdown: kramdown
+permalink: /posts/:title/

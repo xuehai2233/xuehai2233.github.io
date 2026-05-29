@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} | {{ site.title }}</title>
+  <link rel="stylesheet" href="/assets/main.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-content">
+      <h1><a href="/">{{ site.title }}</a></h1>
+      <p class="tagline">{{ site.description }}</p>
+      <nav>
+        <a href="/" class="nav-link">首页</a>
+        <a href="/about" class="nav-link">关于</a>
+      </nav>
+    </div>
+    <div class="header-decoration"></div>
+  </header>
+  
+  <main class="content">
+    {{ content }}
+  </main>
+  
+  <footer class="site-footer">
+    <p>&copy; {{ site.time | date: "%Y" }} {{ site.author }}. 用心记录每一次成长</p>
+  </footer>
+</body>
+</html>
